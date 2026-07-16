@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Welcome</h2>
+
+<p>You are successfully logged in.</p>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+<script>
+
+if(localStorage.getItem("loggedIn")!="true"){
+    window.location="index.html";
+}
+
+function logout(){
+
+localStorage.removeItem("loggedIn");
+
+window.location="index.html";
+
+}
+
+</script>
+
+</body>
+</html>
